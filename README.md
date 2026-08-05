@@ -12,7 +12,7 @@ These labs reproduce those exact scenarios. Each lab deploys a realistic but bro
 
 | # | Lab | Level | Difficulty |
 |---|---|---|---|
-| 01 | [Lab 01 — Access](./Lab-01-S3-Access/) | Associate | Beginner |
+| 01 | [Lab-01-S3— Access](./Lab-01-S3-Access/) | Associate | Beginner |
 | 02 | [Lab 02 — Bucket Region](./Lab-02-Endpoint/) | Associate | Beginner |
 | 03 | [Lab 03 — Recovery](./Lab-03-Recovery/) | Associate | Beginner |
 | 04 | [Lab 04 — Sharing](./Lab-04-Sharing/) | Associate | Beginner |
@@ -35,6 +35,6 @@ terraform destroy
 
 ## Author
 
-**Emmanuel Mulenga** — Multi-Cloud Security Engineer | AWS (6x) | Terraform | CLLMSP
-- LinkedIn: [linkedin.com/in/emmanuel-mulenga](https://www.linkedin.com/in/emmanuel-mulenga)
-- GitHub: [github.com/e-mulenga](https://github.com/e-mulenga)
+**Emmanuel Mulenga** — Multi-Cloud Security Engineer | AWS (6x) | GCP (6x) | Azure (2x) | Terraform | CLLMSP | CLLMSE
+- 🌐 LinkedIn: [linkedin.com/in/emmanuel-mulenga](https://www.linkedin.com/in/emmanuel-mulenga)
+- 💻 GitHub: [github.com/e-mulenga](https://github.com/e-mulenga)
